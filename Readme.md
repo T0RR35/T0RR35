@@ -34,14 +34,20 @@
 
 -----
 
-<div align="justify"> <i><b>Hey</b> :wave:, I'm <code>Rafael Torres</code>, I'm 19 years old and I live in Belo Horizonte, Minas Gerais, Brazil. I've been programming since I was 15 years old. Currently, I'm <code>pursuing a degree</code> in Software Engineering at <a href="https://www.pucminas.br/" target="_blank">PUC Minas</a>. </div>
+<div align="justify">
+<i><b>Hey</b> 👋</i>, I'm <code>Rafael Torres</code>, I'm 19 years old and I live in <b>Belo Horizonte, Minas Gerais, Brazil</b>. I've been programming since I was 15 years old, constantly exploring <i>new technologies</i> and building <i>software solutions</i>.
+</div>
 
 -----
 
-<img height="20" alt="SVG" src="https://joaopauloaramuni.github.io/image/soulgem.svg?raw=true"/>About me:
+<img height="20" alt="SVG" src="https://joaopauloaramuni.github.io/image/soulgem.svg?raw=true"/>&nbsp;<b>About me:</b>
 
-<div align="justify"> 
-Currently, I'm <code>pursuing a degree</code> in <a href="https://www.pucminas.br/campus/lourdes/ensino/graduacao/Paginas/Engenharia-de-Software.aspx" target="_blank">Software Engineering</a> at <a href="https://www.pucminas.br/" target="_blank">PUC Minas</a>. I also hold a Technical degree (2023–2025) in <a href="https://www.dept.cefetmg.br/informatica-2/" target="_blank">Information Technology</a> from the <a href="https://www.cefetmg.br/" target="_blank">Federal Center for Technological Education of Minas Gerais (CEFET-MG)</a>. I have 1 year of professional experience in software development and previously worked as a <code>Software Development Intern</code> at the <a href="https://www.cmbh.mg.gov.br/A-C%C3%A2mara/entenda-a-camara" target="_blank">Belo Horizonte City Council</a>, where I worked as a <code>Full-Stack Developer</code> using <a href="https://www.djangoproject.com/" target="_blank">Django</a> and <a href="https://www.docker.com/" target="_blank">Docker</a> for a FullStack web application development.
+<div align="justify">
+Currently pursuing a degree in <a href="https://www.pucminas.br/campus/lourdes/ensino/graduacao/Paginas/Engenharia-de-Software.aspx" target="_blank"><b>Software Engineering</b></a> at <a href="https://www.pucminas.br/" target="_blank"><b>PUC Minas</b></a>. I also hold a Technical degree in Information Technology (2023–2025) from <a href="https://www.universidade.cefetmg.br/" target="_blank"><b>CEFET-MG (now UFCIMG)</b></a>, the Federal University of Science and Innovation of Minas Gerais.
+
+Currently, I'm contributing to the <a href="https://redeblockchainbrasil.org/" target="_blank"><b>Rede Blockchain Brasil (RBB)</b></a> at <a href="https://www.prodemge.gov.br/institucional" target="_blank"><b>Prodemge</b></a> as a <b>Blockchain Software Development Intern</b>, working with <code>Solidity</code>, <code>Hyperledger Besu</code>, and <code>Docker</code>.
+
+Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="https://www.cmbh.mg.gov.br/A-C%C3%A2mara/entenda-a-camara" target="_blank"><b>Belo Horizonte City Council (CMBH)</b></a>, the municipal legislative body of Belo Horizonte, developing web applications using <code>Django</code> and <code>Docker</code>.
 </div>
 
 -----
