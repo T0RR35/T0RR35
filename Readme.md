@@ -46,7 +46,7 @@
 
 Currently pursuing a degree in <a href="https://www.pucminas.br/campus/lourdes/ensino/graduacao/Paginas/Engenharia-de-Software.aspx" target="_blank"><b>Software Engineering</b></a> at <a href="https://www.pucminas.br/" target="_blank"><b>PUC Minas</b></a>. I also hold a Technical degree in Information Technology (2023–2025) from <a href="https://www.universidade.cefetmg.br/" target="_blank"><b>CEFET-MG (now UFCIMG)</b></a>, the Federal University of Science and Innovation of Minas Gerais.
 
-Currently, I'm contributing to the <a href="https://redeblockchainbrasil.org/" target="_blank"><b>Rede Blockchain Brasil (RBB)</b></a> at <a href="https://www.prodemge.gov.br/institucional" target="_blank"><b>Prodemge</b></a> as a <b>Blockchain Software Development Intern</b>, working with <code>Solidity</code>, <code>Hyperledger Besu</code>, and <code>Docker</code>.
+Currently, I'm contributing to the <a href="https://redeblockchainbrasil.org/" target="_blank"><b>Rede Blockchain Brasil (RBB)</b></a> at <a href="https://www.prodemge.gov.br/institucional" target="_blank"><b>Prodemge</b></a> as a <b>Blockchain Software Development Intern</b>, working with <code>Solidity</code>, <code>Hyperledger Besu</code>, and <code>Docker</code>. You can check out a simple reference implementation of what I work <a href="https://github.com/T0RR35/RBB-dapp-referencia"><b>here</b></a>!
 
 Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="https://www.cmbh.mg.gov.br/A-C%C3%A2mara/entenda-a-camara" target="_blank"><b>Belo Horizonte City Council (CMBH)</b></a>, the municipal legislative body of Belo Horizonte, developing web applications using <code>Django</code> and <code>Docker</code>.
 </div>
