@@ -44,11 +44,11 @@
 
 <div align="justify">
 
-Currently pursuing a degree in <a href="https://www.pucminas.br/campus/lourdes/ensino/graduacao/Paginas/Engenharia-de-Software.aspx" target="_blank"><b>$\color{#00FE87}\textbf{\underline{\text{Software Engineering}}}$</b></a> at <a href="https://www.pucminas.br/" target="_blank"><b>$\color{#00FE87}\textbf{\underline{\text{PUC Minas}}}$</b></a>. I also hold a Technical degree in Information Technology (2023–2025) from <a href="https://www.universidade.cefetmg.br/" target="_blank"><b>$\color{#00FE87}\textbf{\underline{\text{CEFET-MG (now UFCIMG)}}}$</b></a>, the Federal University of Science and Innovation of Minas Gerais.
+Currently pursuing a degree in <a href="https://www.pucminas.br/campus/lourdes/ensino/graduacao/Paginas/Engenharia-de-Software.aspx" target="_blank"><b>Software Engineering</b></a> at <a href="https://www.pucminas.br/" target="_blank"><b>PUC Minas</b></a>. I also hold a Technical degree in Information Technology (2023–2025) from <a href="https://www.universidade.cefetmg.br/" target="_blank"><b>CEFET-MG (now UFCIMG)</b></a>, the Federal University of Science and Innovation of Minas Gerais.
 
-Currently, I'm contributing to the <a href="https://redeblockchainbrasil.org/" target="_blank"><b>$\color{#00FE87}\textbf{\underline{\text{Rede Blockchain Brasil (RBB)}}}$</b></a> at <a href="https://www.prodemge.gov.br/institucional" target="_blank"><b>$\color{#00FE87}\textbf{\underline{\text{Prodemge}}}$</b></a> as a <b>Blockchain Software Development Intern</b>, working with <code>Solidity</code>, <code>Hyperledger Besu</code>, and <code>Docker</code>. You can check out a simple reference implementation of what I work <a href="https://github.com/T0RR35/RBB-dapp-referencia"><b>$\color{#00FE87}\textbf{\underline{\text{here}}}$</b></a>!
+Currently, I'm contributing to the <a href="https://redeblockchainbrasil.org/" target="_blank"><b>Rede Blockchain Brasil (RBB)</b></a> at <a href="https://www.prodemge.gov.br/institucional" target="_blank"><b>Prodemge</b></a> as a <b>Blockchain Software Development Intern</b>, working with <code>Solidity</code>, <code>Hyperledger Besu</code>, and <code>Docker</code>. You can check out a simple reference implementation of what I work <a href="https://github.com/T0RR35/RBB-dapp-referencia"><b>here</b></a>!
 
-Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="https://www.cmbh.mg.gov.br/A-C%C3%A2mara/entenda-a-camara" target="_blank"><b>$\color{#00FE87}\textbf{\underline{\text{Belo Horizonte City Council (CMBH)}}}$</b></a>, the municipal legislative body of Belo Horizonte, developing web applications using <code>Django</code> and <code>Docker</code>.
+Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="https://www.cmbh.mg.gov.br/A-C%C3%A2mara/entenda-a-camara" target="_blank"><b>Belo Horizonte City Council (CMBH)</b></a>, the municipal legislative body of Belo Horizonte, developing web applications using <code>Django</code> and <code>Docker</code>.
 </div>
 
 -----
@@ -62,61 +62,61 @@ Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="htt
     <td align="center" width="80">
       <a href="https://www.w3schools.com/js/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/js.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{JavaScript}}}$</sub>
+        <sub>JavaScript</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://www.typescriptlang.org/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/typescript.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{TypeScript}}}$</sub>
+        <sub>TypeScript</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://www.python.org/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/python.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Python}}}$</sub>
+        <sub>Python</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://www.java.com/pt-BR/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/java.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Java}}}$</sub>
+        <sub>Java</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://react.dev/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/react.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{React}}}$</sub>
+        <sub>React</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://nodejs.org/en/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/nodejs.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Node.js}}}$</sub>
+        <sub>Node.js</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://spring.io/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/spring.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Spring}}}$</sub>
+        <sub>Spring</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://www.djangoproject.com/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/django.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Django}}}$</sub>
+        <sub>Django</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://isocpp.org/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/cpp.svg"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{C++}}}$</sub>
+        <sub>C++</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://soliditylang.org/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/solidity.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Solidity}}}$</sub>
+        <sub>Solidity</sub>
       </a>
     </td>
   </tr>
@@ -129,19 +129,19 @@ Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="htt
     <td align="center" width="80">
       <a href="https://www.postgresql.org/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/postgresql.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{PostgreSQL}}}$</sub>
+        <sub>PostgreSQL</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://www.mysql.com/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/mysql.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{MySQL}}}$</sub>
+        <sub>MySQL</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://www.mongodb.com/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/mongodb.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{MongoDB}}}$</sub>
+        <sub>MongoDB</sub>
       </a>
     </td>
   </tr>
@@ -154,55 +154,55 @@ Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="htt
     <td align="center" width="80">
       <a href="https://ethereum.org/en/developers/docs/intro-to-ethereum/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/blockchain.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Blockchain}}}$</sub>
+        <sub>Blockchain</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://www.docker.com/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/docker.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Docker}}}$</sub>
+        <sub>Docker</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://about.gitlab.com/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/gitlab.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{GitLab}}}$</sub>
+        <sub>GitLab</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://code.visualstudio.com/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/vs.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{VS Code}}}$</sub>
+        <sub>VS Code</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://metamask.io/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/metamask.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{MetaMask}}}$</sub>
+        <sub>MetaMask</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://claude.ai/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/claude.svg"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Claude}}}$</sub>
+        <sub>Claude</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://kiro.dev/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/kiro-ide.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Kiro IDE}}}$</sub>
+        <sub>Kiro IDE</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://insomnia.rest/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/insomnia.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Insomnia}}}$</sub>
+        <sub>Insomnia</sub>
       </a>
     </td>
     <td align="center" width="80">
       <a href="https://www.eclipse.org/downloads/" target="_blank">
         <img width="40" height="40" src="img/tecnologias/eclipse.png"/><br/>
-        <sub>$\color{#00FE87}\textbf{\underline{\text{Eclipse}}}$</sub>
+        <sub>Eclipse</sub>
       </a>
     </td>
   </tr>
@@ -219,13 +219,13 @@ Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="htt
     <td align="center" valign="top" width="220">
       <a href="https://www.cmbh.mg.gov.br/A-C%C3%A2mara/entenda-a-camara" target="_blank">
         <img width="136" height="136" src="img/cmbh.png"/><br/>
-        <b>$\color{#00FE87}\textbf{\underline{\text{Câmara Municipal de BH}}}$</b>
+        <b>Câmara Municipal de BH</b>
       </a>
     </td>
     <td align="center" valign="top" width="220">
       <a href="https://www.prodemge.gov.br/" target="_blank">
         <img width="136" height="136" src="img/prodemge.png"/><br/>
-        <b>$\color{#00FE87}\textbf{\underline{\text{Prodemge}}}$</b>
+        <b>Prodemge</b>
       </a>
     </td>
   </tr>
@@ -255,7 +255,7 @@ Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="htt
 
 <table>
 <tr>
- <td align="center" colspan="2">:watch: <a href="https://wakatime.com/@0567bae2-693c-44f5-a00a-95bfad691d49">$\color{#00FE87}\textbf{\underline{\text{WakaTime Stats since 08/31/2026}}}$</a></td>
+ <td align="center" colspan="2">:watch: <a href="https://wakatime.com/@0567bae2-693c-44f5-a00a-95bfad691d49">WakaTime Stats since 08/31/2026</a></td>
 </tr> 
 <tr>
 <td><img src="https://helio-github-stats.vercel.app/api/wakatime?username=0567bae2-693c-44f5-a00a-95bfad691d49&custom_title=WakaTime+Stats&card_width=466&line_height=25&layout=compact&display_format=time&disable_animations=false&langs_count=22&theme=dark" alt="WakaTime Stats" width="466" loading="lazy"/>
