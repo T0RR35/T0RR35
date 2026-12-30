@@ -1,7 +1,7 @@
 -----
 
 <div align="center">
-  <img alt="Header" width="80%" src="https://github.com/T0RR35/T0RR35/blob/main/img/terminal-animation.svg"/>
+  <img alt="Header" width="80%" src="img/terminal-animation.svg"/>
 </div>
 
 -----
@@ -48,109 +48,148 @@ Currently, I'm <code>pursuing a degree</code> in <a href="https://www.pucminas.b
 
 <h3 align="center">🚀 Languages, frameworks and tools</h3>
 
+<h4 align="center">Languages &amp; Frameworks</h4>
+
 <table align="center">
   <tr>
-    <td align="center" colspan="6"><strong>Languages & Frameworks</strong></td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <a href="https://www.python.org/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/python.png?raw=true"/><br/>
-        <sub>Python</sub>
-      </a>
-    </td>
-    <td align="center" width="96">
-      <a href="https://isocpp.org/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/cpp.svg?raw=true"/><br/>
-        <sub>C++</sub>
-      </a>
-    </td>
-    <td align="center" width="96">
-      <a href="https://www.java.com/pt-BR/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/java.png?raw=true"/><br/>
-        <sub>Java</sub>
-      </a>
-    </td>
-    <td align="center" width="96">
-      <a href="https://spring.io/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/spring.png?raw=true"/><br/>
-        <sub>Spring</sub>
-      </a>
-    </td>
-    <td align="center" width="96">
+    <td align="center" width="88">
       <a href="https://www.w3schools.com/js/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/js.png?raw=true"/><br/>
+        <img width="40" height="40" src="img/tecnologias/js.png"/><br/>
         <sub>JavaScript</sub>
       </a>
     </td>
-    <td align="center" width="96">
+    <td align="center" width="88">
+      <a href="https://www.typescriptlang.org/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/typescript.png"/><br/>
+        <sub>TypeScript</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
+      <a href="https://www.python.org/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/python.png"/><br/>
+        <sub>Python</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
+      <a href="https://www.java.com/pt-BR/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/java.png"/><br/>
+        <sub>Java</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
+      <a href="https://react.dev/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/react.png"/><br/>
+        <sub>React</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
       <a href="https://nodejs.org/en/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/nodejs.png?raw=true"/><br/>
+        <img width="40" height="40" src="img/tecnologias/nodejs.png"/><br/>
         <sub>Node.js</sub>
       </a>
     </td>
-  </tr>
-
-  <tr><td colspan="6">&nbsp;</td></tr>
-
-  <tr>
-    <td align="center" colspan="6"><strong>Databases</strong></td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <a href="https://www.mysql.com/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/mysql.png?raw=true"/><br/>
-        <sub>MySQL</sub>
+    <td align="center" width="88">
+      <a href="https://spring.io/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/spring.png"/><br/>
+        <sub>Spring</sub>
       </a>
     </td>
-    <td align="center" width="96">
+    <td align="center" width="88">
+      <a href="https://isocpp.org/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/cpp.svg"/><br/>
+        <sub>C++</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
+      <a href="https://soliditylang.org/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/solidity.png"/><br/>
+        <sub>Solidity</sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<h4 align="center">Databases</h4>
+
+<table align="center">
+  <tr>
+    <td align="center" width="88">
       <a href="https://www.postgresql.org/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/postgresql.png?raw=true"/><br/>
+        <img width="40" height="40" src="img/tecnologias/postgresql.png"/><br/>
         <sub>PostgreSQL</sub>
       </a>
     </td>
+    <td align="center" width="88">
+      <a href="https://www.mysql.com/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/mysql.png"/><br/>
+        <sub>MySQL</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
+      <a href="https://www.mongodb.com/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/mongodb.png"/><br/>
+        <sub>MongoDB</sub>
+      </a>
+    </td>
   </tr>
+</table>
 
-  <tr><td colspan="6">&nbsp;</td></tr>
+<h4 align="center">Tools &amp; DevOps</h4>
 
+<table align="center">
   <tr>
-    <td align="center" colspan="6"><strong>Tools & DevOps</strong></td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
+    <td align="center" width="88">
+      <a href="https://ethereum.org/en/developers/docs/intro-to-ethereum/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/blockchain.png"/><br/>
+        <sub>Blockchain</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
       <a href="https://www.docker.com/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/docker.png?raw=true"/><br/>
+        <img width="40" height="40" src="img/tecnologias/docker.png"/><br/>
         <sub>Docker</sub>
       </a>
     </td>
-    <td align="center" width="96">
-      <a href="https://insomnia.rest/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/insomnia.png?raw=true"/><br/>
-        <sub>Insomnia</sub>
-      </a>
-    </td>
-    <td align="center" width="96">
+    <td align="center" width="88">
       <a href="https://about.gitlab.com/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/gitlab.png?raw=true"/><br/>
+        <img width="40" height="40" src="img/tecnologias/gitlab.png"/><br/>
         <sub>GitLab</sub>
       </a>
     </td>
-    <td align="center" width="96">
-      <a href="https://www.eclipse.org/downloads/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/eclipse.png?raw=true"/><br/>
-        <sub>Eclipse</sub>
-      </a>
-    </td>
-    <td align="center" width="96">
+    <td align="center" width="88">
       <a href="https://code.visualstudio.com/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/vs.png?raw=true"/><br/>
+        <img width="40" height="40" src="img/tecnologias/vs.png"/><br/>
         <sub>VS Code</sub>
       </a>
     </td>
-    <td align="center" width="96">
+    <td align="center" width="88">
+      <a href="https://metamask.io/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/metamask.png"/><br/>
+        <sub>MetaMask</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
       <a href="https://claude.ai/" target="_blank">
-        <img width="40" height="40" src="https://joaopauloaramuni.github.io/image/claude.svg?raw=true"/><br/>
+        <img width="40" height="40" src="img/tecnologias/claude.svg"/><br/>
         <sub>Claude</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
+      <a href="https://kiro.dev/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/kiro-ide.png"/><br/>
+        <sub>Kiro IDE</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
+      <a href="https://insomnia.rest/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/insomnia.png"/><br/>
+        <sub>Insomnia</sub>
+      </a>
+    </td>
+    <td align="center" width="88">
+      <a href="https://www.eclipse.org/downloads/" target="_blank">
+        <img width="40" height="40" src="img/tecnologias/eclipse.png"/><br/>
+        <sub>Eclipse</sub>
       </a>
     </td>
   </tr>
@@ -166,13 +205,13 @@ Currently, I'm <code>pursuing a degree</code> in <a href="https://www.pucminas.b
   <tr>
     <td align="center" valign="top" width="200">
       <a href="https://www.cmbh.mg.gov.br/A-C%C3%A2mara/entenda-a-camara" target="_blank">
-        <img width="120" height="120" src="https://github.com/T0RR35/T0RR35/blob/main/img/cmbh.png?raw=true"/><br/>
+        <img width="120" height="120" src="img/cmbh.png"/><br/>
         <sub>Câmara Municipal de BH</sub>
       </a>
     </td>
     <td align="center" valign="top" width="200">
       <a href="https://www.prodemge.gov.br/" target="_blank">
-        <img width="120" height="120" src="https://github.com/T0RR35/T0RR35/blob/main/img/prodemge.png?raw=true"/><br/>
+        <img width="120" height="120" src="img/prodemge.png"/><br/>
         <sub>Prodemge</sub>
       </a>
     </td>
