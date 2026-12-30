@@ -213,13 +213,13 @@ Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="htt
     <td align="center" valign="top" width="220">
       <a href="https://www.cmbh.mg.gov.br/A-C%C3%A2mara/entenda-a-camara" target="_blank">
         <img width="136" height="136" src="img/cmbh.png"/><br/>
-        <sub>Câmara Municipal de BH</sub>
+        <b>Câmara Municipal de BH</b>
       </a>
     </td>
     <td align="center" valign="top" width="220">
       <a href="https://www.prodemge.gov.br/" target="_blank">
         <img width="136" height="136" src="img/prodemge.png"/><br/>
-        <sub>Prodemge</sub>
+        <b>Prodemge</b>
       </a>
     </td>
   </tr>
