@@ -43,6 +43,7 @@
 <img height="20" alt="SVG" src="https://joaopauloaramuni.github.io/image/soulgem.svg?raw=true"/>&nbsp;<b>About me:</b>
 
 <div align="justify">
+
 Currently pursuing a degree in <a href="https://www.pucminas.br/campus/lourdes/ensino/graduacao/Paginas/Engenharia-de-Software.aspx" target="_blank"><b>Software Engineering</b></a> at <a href="https://www.pucminas.br/" target="_blank"><b>PUC Minas</b></a>. I also hold a Technical degree in Information Technology (2023–2025) from <a href="https://www.universidade.cefetmg.br/" target="_blank"><b>CEFET-MG (now UFCIMG)</b></a>, the Federal University of Science and Innovation of Minas Gerais.
 
 Currently, I'm contributing to the <a href="https://redeblockchainbrasil.org/" target="_blank"><b>Rede Blockchain Brasil (RBB)</b></a> at <a href="https://www.prodemge.gov.br/institucional" target="_blank"><b>Prodemge</b></a> as a <b>Blockchain Software Development Intern</b>, working with <code>Solidity</code>, <code>Hyperledger Besu</code>, and <code>Docker</code>.
@@ -207,17 +208,17 @@ Previously, I worked as a <b>Full-Stack Developer Intern</b> at the <a href="htt
 
 <img height="20" alt="SVG" src="https://joaopauloaramuni.github.io/image/handshake2.svg?v=2&cb=1"/>&nbsp;Companies I've worked:
 
-<table align="center">
+<table align="center" border="1" cellpadding="16" cellspacing="16">
   <tr>
-    <td align="center" valign="top" width="200">
+    <td align="center" valign="top" width="220">
       <a href="https://www.cmbh.mg.gov.br/A-C%C3%A2mara/entenda-a-camara" target="_blank">
-        <img width="120" height="120" src="img/cmbh.png"/><br/>
+        <img width="136" height="136" src="img/cmbh.png"/><br/>
         <sub>Câmara Municipal de BH</sub>
       </a>
     </td>
-    <td align="center" valign="top" width="200">
+    <td align="center" valign="top" width="220">
       <a href="https://www.prodemge.gov.br/" target="_blank">
-        <img width="120" height="120" src="img/prodemge.png"/><br/>
+        <img width="136" height="136" src="img/prodemge.png"/><br/>
         <sub>Prodemge</sub>
       </a>
     </td>
